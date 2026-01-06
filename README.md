@@ -1,1 +1,15 @@
-# program53
+def fact(n):
+    if n==1:
+        f=1
+    else:
+        f=n*fact(n-1)
+    return f
+num=int(input("enter an integer:"))
+result=fact(num)
+print("the factorial of",num,"is:",result)
+
+
+Output;
+
+enter an integer:6
+the factorial of 6 is: 720
